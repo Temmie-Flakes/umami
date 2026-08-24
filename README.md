@@ -25,10 +25,10 @@ The code is awful and old, it was a simple script that grew out of control
 2. Extract the zip
 3. Go to your browsers `manage extensions` page
 4. Turn on `developer mode`
-5. Click `Load unpacked` and point the the folder called **`src`** inside the folder you extracted
+5. Click `Load unpacked` and point the folder called **`src`** inside the folder you extracted
 
 <del>
-### To install (Firefox Developer Edition):~
+### To install (Firefox Developer Edition):
 ----
 * You need the [development version of Firefox](https://www.mozilla.org/en-US/firefox/developer/) to be able to have the extension perminently (otherwise you must load it as a "Temporary Add-on" which will get deleted it when you restart firefox)
 1. Download this repo as a zip.
