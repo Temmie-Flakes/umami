@@ -159,12 +159,15 @@ var Thumbs;
 							throw "data empty";
 						}
 
-						const vup = $(".post-vote-up-link", data);
-						const vdn = $(".post-vote-down-link", data);
-						const fav = $(".fav-buttons", data);
-
-						thumb.data("faved", fav.hasClass("fav-buttons-true"));
-						thumb.data("voted", vup.find(".score-positive").hasClass("score-positive") ? 1 : vdn.find(".score-negative").hasClass("score-negative") ? -1 : 0);
+						//const vup = $(".post-vote-up-link", data);
+						//const vdn = $(".post-vote-down-link", data);
+						const vote = $(".ptbr-vote", data);
+						//const fav = $(".fav-buttons", data);
+						const fav = $(".ptbr-favorite", data);
+						//thumb.data("faved", fav.hasClass("fav-buttons-true"));
+						thumb.data("faved", fav.find("button").attr("favorited") === "true");
+						//thumb.data("voted", vup.find(".score-positive").hasClass("score-positive") ? 1 : vdn.find(".score-negative").hasClass("score-negative") ? -1 : 0);
+						thumb.data("voted", parseInt($(".ptbr-vote", data).attr("data-vote") || 0, 10));
 						thumb.data("score", parseInt($("span.post-score", data).first().text()));
 
 						const content = $("#image-container", data);
