@@ -175,7 +175,7 @@ var Thumbs;
 						switch (Config.get(confPostResolution)) {
 							case "high":
 								thumb.data("content").find("#image").attr("src", thumb.data("content").attr("data-file-url"));
-								thumb.data("content").find("#image").find("source").remove();
+								thumb.data("content").find("source").remove();
 								break;
 							case "low":
 								if (thumb.data("content").find("#image").is("video")){
@@ -183,7 +183,7 @@ var Thumbs;
 								} else {
 									thumb.data("content").find("#image").attr("src", thumb.data("content").attr("data-sample-url"));
 								}
-								thumb.data("content").find("#image").find("source").remove();
+								thumb.data("content").find("source").remove();
 								break;
 							case "default":
 							default:
