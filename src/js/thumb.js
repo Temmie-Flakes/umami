@@ -153,7 +153,7 @@ var Thumbs;
 			} else {
 				const url = thumb.find("a").attr("href");
 				thumb.data("link", url);
-				Request.get(url)
+				Request.get(url.split('?')[0]) //removes the URL javascript when getting image data
 					.then((data) => {
 						if (typeof data !== "string" || data.length < 10) {
 							throw "data empty";
